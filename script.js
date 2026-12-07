@@ -2,93 +2,102 @@
 const songs = [
     {
         id: 1,
-        title: "Midnight City Lights",
-        artist: "The Night Owls",
-        album: "After Hours",
-        url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
-        emoji: "🌃",
+        title: "Balkan Girl",
+        artist: "Dhanda Nyoliwala",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Balkan Girl - Dhanda Nyoliwala 320 Kbps.mp3")}`,
+        emoji: "🎵",
         colors: ["#173b65", "#6b3e83"]
     },
     {
         id: 2,
-        title: "Golden Hour",
-        artist: "Mira Sol",
-        album: "Golden",
-        url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
-        emoji: "🌅",
+        title: "Do Numbari",
+        artist: "Mirzapur The Movie",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Do Numbari  - Mirzapur The Movie 320 Kbps.mp3")}`,
+        emoji: "🎵",
         colors: ["#b66b32", "#e8c46b"]
     },
     {
         id: 3,
-        title: "Slow Motion",
-        artist: "Paper Planes",
-        album: "Somewhere",
-        url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
-        emoji: "🌿",
+        title: "Forever",
+        artist: "Dhanda Nyoliwala",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Forever - Dhanda Nyoliwala 320 Kbps.mp3")}`,
+        emoji: "🎵",
         colors: ["#27665b", "#8dba8a"]
     },
     {
         id: 4,
-        title: "Neon Dreams",
-        artist: "Luna Park",
-        album: "Neon Dreams",
-        url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
-        emoji: "🌌",
+        title: "Ishq Bawla",
+        artist: "Dhanda Nyoliwala",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Ishq Bawla - Dhanda Nyoliwala 320 Kbps.mp3")}`,
+        emoji: "🎵",
         colors: ["#642c55", "#b65e83"]
     },
     {
         id: 5,
-        title: "Open Skies",
-        artist: "Atlas Avenue",
-        album: "Horizons",
-        url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
-        emoji: "🌊",
+        title: "Maruti",
+        artist: "Dhanda Nyoliwala",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Maruti - Dhanda Nyoliwala 320 Kbps.mp3")}`,
+        emoji: "🎵",
         colors: ["#286c86", "#89c5c9"]
     },
     {
         id: 6,
-        title: "Velvet Echo",
-        artist: "June & Co.",
-        album: "Velvet",
-        url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
-        emoji: "🎧",
+        title: "Nobody Came",
+        artist: "Dhanda Nyoliwala",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Nobody Came - Dhanda Nyoliwala 320 Kbps.mp3")}`,
+        emoji: "🎵",
         colors: ["#664d38", "#c6a477"]
     },
     {
         id: 7,
-        title: "Electric Heart",
-        artist: "Nova",
-        album: "Pulse",
-        url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
-        emoji: "💫",
+        title: "Not Guilty",
+        artist: "Unknown Artist",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Not Guilty 320 Kbps.mp3")}`,
+        emoji: "🎵",
         colors: ["#a43e43", "#e18c62"]
     },
     {
         id: 8,
-        title: "Blue Horizon",
-        artist: "The Coast",
-        album: "Tides",
-        url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
-        emoji: "🌊",
+        title: "Shree Hanuman Chalisa",
+        artist: "Hariharan",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Shree_Hanuman_Chalisa.mp3")}`,
+        emoji: "🎵",
         colors: ["#234b85", "#6b9acb"]
     },
     {
         id: 9,
-        title: "Starlight Drive",
-        artist: "Kelly Demo",
-        album: "Afterglow",
-        url: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",
-        emoji: "🌠",
+        title: "Surrey BC",
+        artist: "Dhanda Nyoliwala",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Surrey BC - Dhanda Nyoliwala 320 Kbps.mp3")}`,
+        emoji: "🎵",
         colors: ["#493a83", "#ce7195"]
     },
     {
         id: 10,
-        title: "Shree Hanuman Chalisa",
-        artist: "Hariharan",
-        album: "Your Album",
-        url: "./Shree_Hanuman_Chalisa.mp3",
+        title: "Tension",
+        artist: "Dhanda Nyoliwala",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Tension - Dhanda Nyoliwala 320 Kbps.mp3")}`,
         emoji: "🎵",
         colors: ["#234b85", "#6b9acb"]
+    },
+    {
+        id: 11,
+        title: "Vomit On Paper",
+        artist: "Dhanda Nyoliwala",
+        album: "Your Music",
+        url: `./Music/${encodeURIComponent("Vomit On Paper - Dhanda Nyoliwala 320 Kbps.mp3")}`,
+        emoji: "🎵",
+        colors: ["#286c86", "#89c5c9"]
     }
 ];
 
@@ -175,10 +184,7 @@ function renderHome() {
         </button>
     `).join("");
 
-    $("albumGrid").innerHTML = songs
-        .slice(0, 4)
-        .map(renderCard)
-        .join("");
+    $("albumGrid").innerHTML = songs.map(renderCard).join("");
 
     $("popularSongs").innerHTML = songs
         .map(renderSong)
